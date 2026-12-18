@@ -22,8 +22,6 @@ Parses raw HTTP access logs (`/app/access.log`) inside an isolated Docker contai
 ├── tests/
 │   ├── test.sh          # Verifier entrypoint script
 │   └── test_outputs.py  # Automated pytest assertions for report.json
-├── instruction.md       # Report specification & expected output format
-└── task.toml            # Environment & runtime configuration
 ```
 
 ## Tech Stack
